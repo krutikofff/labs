@@ -20,7 +20,7 @@
 Открой терминал в папке, куда хочешь сохранить проект, и вбей:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/krutikofff/labs
 cd labs
 ```
 
